@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<title>Педагог портфолиосы — Қуандықова Жұлдыз Манасқызы</title>
+
+<style>
+body{
+    margin:0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f2f4f7;
+    color:#333;
+}
+
+header{
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+
+header h1{
+    margin:0;
+    font-size:32px;
+}
+
+header p{
+    margin:8px 0 0;
+    font-size:18px;
+}
+
+.container{
+    width:90%;
+    max-width:900px;
+    margin:30px auto;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    margin-bottom:20px;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.08);
+}
+
+h2{
+    margin-top:0;
+    color:#1e3c72;
+    border-bottom:2px solid #e6e6e6;
+    padding-bottom:8px;
+}
+
+ul{
+    line-height:1.8;
+    padding-left:20px;
+}
+
+.footer{
+    text-align:center;
+    padding:20px;
+    color:#777;
+    font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Қуандықова Жұлдыз Манасқызы</h1>
+    <p>Қазақ тілі мен әдебиеті пәні мұғалімі</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>Жеке мәлімет</h2>
+        <ul>
+            <li><strong>Еңбек өтілі:</strong> 6 жыл</li>
+            <li><strong>Санаты:</strong> Педагог-модератор</li>
+            <li><strong>Жұмыс орны:</strong> Ақтау қаласы, Фариза Оңғарсынова атындағы №29 мектеп-гимназиясы</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Педагогикалық ұстанымым</h2>
+        <p>
+            Әр оқушы — жеке тұлға. Олардың қабілетін ашу, білімге деген қызығушылығын арттыру,
+            заманауи әдістер мен цифрлық технологияларды тиімді қолдану — менің басты ұстанымым.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Кәсіби жетістіктерім</h2>
+        <ul>
+            <li>Ашық сабақтар мен шеберлік сыныптары</li>
+            <li>Инновациялық әдістерді сабақта қолдану</li>
+            <li>Оқушылардың ғылыми жобаларына жетекшілік ету</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Сабақтағы әдіс-тәсілдер</h2>
+        <ul>
+            <li>Сыни тұрғыдан ойлау</li>
+            <li>Жобалық оқыту</li>
+            <li>Цифрлық білім беру ресурстары</li>
+            <li>ЖИ (жасанды интеллект) құралдарын қолдану</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Оқушылар жетістігі</h2>
+        <ul>
+            <li>Пәндік олимпиадалар жүлдегерлері</li>
+            <li>Ғылыми жоба байқауы жеңімпаздары</li>
+            <li>Шығармашылық байқаулар қатысушылары</li>
+        </ul>
+    </div>
+
+</div>
+
+<div class="footer">
+    © 2026 Педагог портфолиосы
+</div>
+
+</body>
+</html>
